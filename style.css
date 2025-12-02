@@ -1,0 +1,95 @@
+
+body {
+    background-image: url('image/bg.jpg');
+    background-color: #f0f8ff; /* Запасний колір, якщо картинки немає */
+    background-attachment: fixed;
+    background-size: cover; 
+    font-family: 'Times New Roman', serif;
+}
+
+/* 2. Стилі для абзаців (P) */
+p {
+
+    text-indent: 30px;
+    
+    text-align: justify;
+    
+    margin-left: 10%;
+    margin-right: 10%;
+    
+    font-style: italic;
+    
+    font-size: 14pt;
+    line-height: 1.5;
+    color: #ffffff;
+}
+
+h1 {
+
+    font-weight: bold;
+    
+    text-align: center;
+    
+    color: #8B0000;
+    
+    font-style: normal; 
+    
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+img.left-img {
+    float: left;
+    margin: 10px 20px 10px 10%;
+    border: 2px solid #333;
+    width: 450px;
+}
+
+img.right-img {
+    float: right;
+    margin: 10px 10% 10px 20px;
+    border: 2px solid #333;
+    width: 450px;
+}
+
+img.center-img {
+    display: block;
+    margin: 0 auto;
+    border: 2px solid #333;
+    width: 600px;
+}
+
+a:link {
+    color: green;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:visited {
+    color: darkblue;
+    text-decoration: none;
+}
+
+a:hover {
+    color: red;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+a:active {
+    color: orange;
+}
+
+.nav-menu {
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 10px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #8B0000;
+}
+
+.nav-menu a {
+    margin: 0 15px;
+    font-size: 16pt;
+    font-style: normal;
+}
